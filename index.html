@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>VBio Cleaning – Professional Cleaning in Corby</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        :root {
+            --primary: #2E7D32;
+            --primary-dark: #1B5E20;
+            --light: #f9f9f9;
+            --text: #333;
+            --accent: #FFC107;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        }
+
+        body {
+            background: #ffffff;
+            color: var(--text);
+            line-height: 1.6;
+        }
+
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            background: rgba(255,255,255,0.96);
+            backdrop-filter: blur(8px);
+            border-bottom: 1px solid #eee;
+        }
+
+        .nav {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 12px 20px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .logo {
+            font-weight: 700;
+            font-size: 1.2rem;
+            color: var(--primary-dark);
+            letter-spacing: 0.04em;
+        }
+
+        .nav-links a {
+            margin-left: 18px;
+            text-decoration: none;
+            color: var(--text);
+            font-size: 0.95rem;
+        }
+
+        .nav-links a:hover {
+            color: var(--primary);
+        }
+
+        .hero {
+            display: grid;
+            grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 60px 20px 40px;
+            gap: 40px;
+            align-items: center;
+        }
+
+        .hero-text h1 {
+            font-size: 2.4rem;
+            margin-bottom: 12px;
+            color: var(--primary-dark);
+        }
+
+        .hero-text h1 span {
+            color: var(--primary);
+        }
+
+        .hero-text p {
+            font-size: 1rem;
+            margin-bottom: 18px;
+            color: #555;
+        }
+
+        .hero-badge {
+            display: inline-block;
+            background: #E8F5E9;
+            color: var(--primary-dark);
+            padding: 6px 12px;
+            border-radius: 999px;
+            font-size: 0.8rem;
+            margin-bottom: 10px;
+        }
+
+        .hero-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 10px;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 10px 20px;
+            border-radius: 999px;
+            border: none;
+            cursor: pointer;
+            font-size: 0.95rem;
+            text-decoration: none;
+            transition: 0.2s ease;
+        }
+
+        .btn-primary {
+            background: var(--primary);
+            color: #fff;
+        }
+
+        .btn-primary:hover {
+            background: var(--primary-dark);
+        }
+
+        .btn-outline {
+            border: 1px solid var(--primary);
+            color: var(--primary-dark);
+            background: #fff;
+        }
+
+        .btn-outline:hover {
+            background: #E8F5E9;
+        }
+
+        .hero-image {
+            border-radius: 18px;
+            overflow: hidden;
+            box-shadow: 0 18px 40px rgba(0,0,0,0.12);
+        }
+
+        .hero-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        .promo-strip {
+            background: var(--primary-dark);
+            color: #fff;
+            padding: 10px 20px;
+            text-align: center;
+            font-size: 0.95rem;
+        }
+
+        .promo-strip span {
+            color: var(--accent);
+            font-weight: 600;
+        }
+
+        section {
+            padding: 50px 20px;
+        }
+
+        .section-inner {
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+
+        .section-title {
+            font-size: 1.8rem;
+            margin-bottom: 8px;
+            color: var(--primary-dark);
+        }
+
+        .section-subtitle {
+            color: #666;
+            margin-bottom: 24px;
+            font-size: 0.95rem;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: #fff;
+            border-radius: 14px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.06);
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .card img {
+            width: 100%;
+            height: 160px;
+            object-fit: cover;
+        }
+
+        .card-body {
+            padding: 16px 16px 18px;
+        }
+
+        .card-title {
+            font-weight: 600;
+            margin-bottom: 6px;
+            color: var(--primary-dark);
+        }
+
+        .card-text {
+            font-size: 0.9rem;
+            color: #555;
+        }
+
+        .why-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 18px;
+        }
+
+        .why-item {
+            background: #F5F5F5;
+            border-radius: 12px;
+            padding: 14px 16px;
+        }
+
+        .why-item h4 {
+            font-size: 1rem;
+            margin-bottom: 4px;
+            color: var(--primary-dark);
+        }
+
+        .why-item p {
+            font-size: 0.9rem;
+            color: #555;
+        }
+
+        .prices-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+            gap: 20px;
+        }
+
+        .price-card {
+            background: #fff;
+            border-radius: 16px;
+            box-shadow: 0 12px 30px rgba(0,0,0,0.07);
+            padding: 18px 18px 20px;
+            border-top: 4px solid var(--primary);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .price-name {
+            font-weight: 600;
+            font-size: 1.05rem;
+            margin-bottom: 4px;
+            color: var(--primary-dark);
+        }
+
+        .price-tag {
+            font-size: 1.2rem;
+            font-weight: 700;
+            margin-bottom: 6px;
+        }
+
+        .price-tag span {
+            font-size: 0.8rem;
+            font-weight: 500;
+            color: #777;
+        }
+
+        .price-desc {
+            font-size: 0.9rem;
+            color: #555;
+            margin-bottom: 10px;
+        }
+
+        .price-list {
+            list-style: none;
+            font-size: 0.9rem;
+            color: #555;
+            margin-bottom: 12px;
+        }
+
+        .price-list li::before {
+            content: "• ";
+            color: var(--primary);
+        }
+
+        .tag {
+            display: inline-block;
+            font-size: 0.75rem;
+            padding: 3px 8px;
+            border-radius: 999px;
+            background: #E8F5E9;
+            color: var(--primary-dark);
+            margin-bottom: 6px;
+        }
+
+        .testimonials {
+            background: #F9FAFB;
+        }
+
+        .test-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 18px;
+        }
+
+        .test-card {
+            background: #fff;
+            border-radius: 14px;
+            padding: 16px 18px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+        }
+
+        .test-text {
+            font-size: 0.9rem;
+            color: #555;
+            margin-bottom: 8px;
+        }
+
+        .test-name {
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: var(--primary-dark);
+        }
+
+        .test-role {
+            font-size: 0.8rem;
+            color: #777;
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+            gap: 24px;
+        }
+
+        .contact-item {
+            margin-bottom: 10px;
+            font-size: 0.95rem;
+        }
+
+        .contact-label {
+            font-weight: 600;
+            color: var(--primary-dark);
+        }
+
+        .contact-actions {
+            margin-top: 14px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .whatsapp {
+            background: #25D366;
+            color: #fff;
+        }
+
+        .whatsapp:hover {
+            background: #1EB857;
+        }
+
+        footer {
+            background: #111827;
+            color: #9CA3AF;
+            padding: 18px 20px;
+            font-size: 0.85rem;
+        }
+
+        footer .footer-inner {
+            max-width: 1100px;
+            margin: 0 auto;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 10px;
+            align-items: center;
+        }
+
+        @media (max-width: 800px) {
+            .hero {
+                grid-template-columns: 1fr;
+                padding-top: 30px;
+            }
+            .hero-image {
+                order: -1;
+            }
+            .nav-links {
+                display: none;
+            }
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="nav">
+        <div class="logo">VBio Cleaning</div>
+        <div class="nav-links">
+            <a href="#services">Services</a>
+            <a href="#prices">Prices</a>
+            <a href="#why">Why us</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </div>
+</header>
+
+<div class="hero">
+    <div class="hero-text">
+        <div class="hero-badge">Professional home cleaning in Corby</div>
+        <h1><span>VBio Cleaning</span> – spotless homes, zero stress</h1>
+        <p>Reliable, friendly and detail‑oriented cleaning for busy people and families. Regular visits or one‑time deep cleaning – you choose, we deliver.</p>
+        <div class="hero-actions">
+            <a href="#contact" class="btn btn-primary">Book now</a>
+            <a href="https://wa.me/447588859659" class="btn whatsapp" target="_blank">WhatsApp us</a>
+        </div>
+    </div>
+    <div class="hero-image">
+        <img src="https://images.pexels.com/photos/4107284/pexels-photo-4107284.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Clean modern living room">
+    </div>
+</div>
+
+<div class="promo-strip">
+    <span>Super Offer:</span> Regular clients £50 / visit • One‑time cleaning £80 – 2 bedrooms, bathroom & kitchen
+</div>
+
+<section id="services">
+    <div class="section-inner">
+        <h2 class="section-title">Services</h2>
+        <p class="section-subtitle">Modern, professional cleaning tailored for homes in Corby – with attention to every detail.</p>
+
+        <div class="services-grid">
+            <div class="card">
+                <img src="https://images.pexels.com/photos/4107283/pexels-photo-4107283.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Living room cleaning">
+                <div class="card-body">
+                    <div class="card-title">House cleaning</div>
+                    <div class="card-text">Regular or one‑time cleaning for living rooms and common areas – dusting, vacuuming, mopping and surfaces.</div>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://images.pexels.com/photos/4107281/pexels-photo-4107281.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Bathroom cleaning">
+                <div class="card-body">
+                    <div class="card-title">Bathroom cleaning</div>
+                    <div class="card-text">Thorough cleaning of toilets, sinks, showers, tiles and mirrors – fresh, hygienic and shining.</div>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://images.pexels.com/photos/4109795/pexels-photo-4109795.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Kitchen cleaning">
+                <div class="card-body">
+                    <div class="card-title">Kitchen cleaning</div>
+                    <div class="card-text">Worktops, hob, exterior of appliances, cupboard fronts and floors – clean and safe cooking space.</div>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://images.pexels.com/photos/4107287/pexels-photo-4107287.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Bedroom cleaning">
+                <div class="card-body">
+                    <div class="card-title">Bedroom cleaning</div>
+                    <div class="card-text">Dusting, vacuuming, surfaces and mirrors – calm, tidy and relaxing bedrooms.</div>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://images.pexels.com/photos/4107282/pexels-photo-4107282.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Carpet cleaning">
+                <div class="card-body">
+                    <div class="card-title">Carpet & rugs</div>
+                    <div class="card-text">Vacuuming and optional deep cleaning for carpets and rugs – fresher floors and better air.</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="why">
+    <div class="section-inner">
+        <h2 class="section-title">Why choose VBio Cleaning</h2>
+        <p class="section-subtitle">We focus on trust, consistency and results – so you can focus on your life, not on cleaning.</p>
+
+        <div class="why-grid">
+            <div class="why-item">
+                <h4>Trusted & reliable</h4>
+                <p>Friendly, careful and respectful in every home. We treat your space like our own.</p>
+            </div>
+            <div class="why-item">
+                <h4>Professional products</h4>
+                <p>We use quality cleaning products and equipment for safe and effective results.</p>
+            </div>
+            <div class="why-item">
+                <h4>Clear pricing</h4>
+                <p>No hidden fees. Transparent starting prices and tailored quotes for every home.</p>
+            </div>
+            <div class="why-item">
+                <h4>Flexible scheduling</h4>
+                <p>Regular visits or one‑time cleaning – mornings, afternoons or weekends where possible.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="prices">
+    <div class="section-inner">
+        <h2 class="section-title">Prices</h2>
+        <p class="section-subtitle">Starting prices for a standard 2‑bedroom home with bathroom and kitchen. Final quote depends on size and condition.</p>
+
+        <div class="prices-grid">
+            <div class="price-card">
+                <div>
+                    <div class="tag">Most popular</div>
+                    <div class="price-name">Regular Cleaning</div>
+                    <div class="price-tag">£50 <span>/ visit</span></div>
+                    <div class="price-desc">For regular clients – weekly or bi‑weekly cleaning.</div>
+                    <ul class="price-list">
+                        <li>Living room, 2 bedrooms, bathroom, kitchen</li>
+                        <li
